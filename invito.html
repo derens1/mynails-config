@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scarica My Nails</title>
+<meta name="description" content="La tua onicotecnica usa My Nails: scaricala gratis per ricordarti gli appuntamenti e seguire le tue unghie.">
+<meta property="og:title" content="Scarica My Nails 💅">
+<meta property="og:description" content="I promemoria dei tuoi appuntamenti e il diario delle tue unghie. Gratis.">
+<style>
+/* Pagina dell'invito: chi la apre dal telefono viene portata subito allo store giusto; altrimenti sceglie con i due pulsanti */
+:root {
+  --bg: #FBF1F4; --band: #B65A72; --on-band: #FFFFFF; --ink: #3E1F2A; --muted: #74505D;
+  --panel: #FFFFFF; --line: #EED3DB; --btn: #8E4F88; --on-btn: #FFFFFF;
+  --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1E1418; --band: #5E2A39; --on-band: #FFF3F6; --ink: #F6E6EB; --muted: #C9A9B4; --panel: #2A1C22; --line: #42303A; --btn: #D88FB0; --on-btn: #2A1C22; color-scheme: dark }
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5; min-height: 100vh }
+.band { background: var(--band); color: var(--on-band); text-align: center; padding: 36px 20px 52px; border-radius: 0 0 40px 40px }
+.band svg { width: 108px; height: 108px }
+h1 { margin: 8px 0 4px; font-size: 30px; line-height: 1.15; letter-spacing: -0.01em }
+.band p { margin: 0; opacity: .92 }
+main { max-width: 460px; margin: -28px auto 0; padding: 0 16px 40px }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 20px }
+ul { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px }
+li { display: flex; gap: 10px; align-items: flex-start }
+li span { flex: none; width: 28px; height: 28px; border-radius: 14px; background: var(--bg); display: grid; place-items: center; font-size: 15px }
+.btn { display: block; text-align: center; text-decoration: none; font-weight: 700; padding: 15px 16px; border-radius: 16px; background: var(--btn); color: var(--on-btn); margin-top: 10px }
+.btn.alt { background: transparent; color: var(--ink); border: 1.5px solid var(--line) }
+.btn:focus-visible { outline: 3px solid var(--band); outline-offset: 2px }
+.nota { text-align: center; color: var(--muted); font-size: 14px; margin-top: 18px }
+.nota a { color: inherit }
+</style>
+</head>
+<body>
+<header class="band">
+  <svg viewBox="0 0 200 212" xmlns="http://www.w3.org/2000/svg"><path d="M164 24l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5z" fill="#FFFFFF"/><path d="M28 62l2.4 6 6 2.4-6 2.4-2.4 6-2.4-6-6-2.4 6-2.4z" fill="#FFFFFF" opacity=".85"/><rect x="76" y="8" width="48" height="66" rx="14" fill="#C9687F"/><rect x="85" y="15" width="8" height="46" rx="4" fill="#FFFFFF" opacity=".35"/><rect x="68" y="66" width="64" height="16" rx="6" fill="#A84F66"/><rect x="36" y="78" width="128" height="122" rx="40" fill="#F6C3CF"/><path d="M36 146h128v14a40 40 0 0 1-40 40H76a40 40 0 0 1-40-40z" fill="#EFA3B6"/><rect x="48" y="94" width="10" height="42" rx="5" fill="#FFFFFF" opacity=".65"/><rect x="48" y="142" width="10" height="10" rx="5" fill="#FFFFFF" opacity=".5"/><ellipse cx="82" cy="120" rx="7.5" ry="9.5" fill="#4A2330"/><circle cx="84.8" cy="116.2" r="2.8" fill="#FFFFFF"/><path d="M76 108l-4-5M80 106l-2-6" stroke="#4A2330" stroke-width="2.6" stroke-linecap="round"/><path d="M111 122q8.5-9 17 0" fill="none" stroke="#4A2330" stroke-width="4" stroke-linecap="round"/><ellipse cx="69" cy="137" rx="9" ry="5.5" fill="#EE8FA6" opacity=".8"/><ellipse cx="133" cy="137" rx="9" ry="5.5" fill="#EE8FA6" opacity=".8"/><path d="M92 135q8 10 17 0" fill="#B0263B" stroke="#4A2330" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="77" y="160" width="46" height="20" rx="7" fill="#FFF7F9"/><text x="100" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#9C445B">Jelly</text><path d="M160 136q16-4 20-24" fill="none" stroke="#C9687F" stroke-width="7" stroke-linecap="round"/><g transform="rotate(8 183 104)"><rect x="179" y="54" width="8" height="50" rx="4" fill="#A84F66"/><path d="M177 56l6-20 6 20z" fill="#EFA3B6"/></g><circle cx="182" cy="106" r="8" fill="#F6C3CF" stroke="#C9687F" stroke-width="2"/></svg>
+  <h1>My Nails</h1>
+  <p>La tua onicotecnica ti ha segnato un appuntamento 💅</p>
+</header>
+<main>
+  <div class="card">
+    <ul>
+      <li><span aria-hidden="true">🔔</span><div>Ti ricorda l’appuntamento qualche giorno prima</div></li>
+      <li><span aria-hidden="true">💅</span><div>Vedi la ricrescita delle unghie e quando fare il refill</div></li>
+      <li><span aria-hidden="true">✨</span><div>Il diario delle tue unghie e le idee da mostrarle</div></li>
+    </ul>
+    <a class="btn" id="ios" href="https://apps.apple.com/app/id6831561052">Scarica per iPhone (App Store)</a>
+    <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.simoderens.mynails">Scarica per Android (Google Play)</a>
+    <p class="nota" id="vai" hidden>Ti sto portando allo store…</p>
+  </div>
+  <p class="nota">Gratis, senza account: i tuoi dati restano sul telefono.<br><a href="./">Privacy e supporto</a></p>
+</main>
+<script>
+// Dal telefono si va dritti allo store giusto; dal computer restano i due pulsanti.
+(function () {
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var dove = ios ? document.getElementById('ios') : android ? document.getElementById('android') : null;
+  if (!dove) return;
+  // il pulsante giusto in cima, l'altro come alternativa
+  var altro = ios ? document.getElementById('android') : document.getElementById('ios');
+  altro.classList.add('alt');
+  if (android) dove.parentNode.insertBefore(dove, altro);
+  document.getElementById('vai').hidden = false;
+  setTimeout(function () { location.href = dove.href; }, 600);
+})();
+</script>
+</body>
+</html>

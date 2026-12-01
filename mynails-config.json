@@ -1,5 +1,15 @@
 {
-  "fondatriciFinoA": "2027-06-30",
+  "versione": {
+    "ios": {
+      "ultima": "1.0.0",
+      "minima": "1.0.0"
+    },
+    "android": {
+      "ultima": "1.0.2",
+      "minima": "1.0.0"
+    },
+    "novita": "Permessi spiegati per I miei lavori, home più ordinata e tante piccole migliorie. Aggiorna per avere tutto al meglio! 💅"
+  },
   "offerte": [
     {
       "id": "michellenails-deborah",
@@ -23,5 +33,142 @@
       "pubblico": "tecniche",
       "logo": "https://www.nailfor.com/img/nailforcom-vendita-logo-15983508311.jpg"
     }
-  ]
+  ],
+  "avvento": [
+    {
+      "cat": "trucco",
+      "testo": "Non agitare il semipermanente: fai rotolare la boccetta tra le mani, così non si formano bollicine."
+    },
+    {
+      "cat": "curiosita",
+      "testo": "Lo strato appiccicoso dopo la polimerizzazione si chiama “strato di dispersione”: è il prodotto rimasto non polimerizzato che, a contatto con l’ossigeno, crea quella patina appiccicosa."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Con i colori scuri togli sempre lo strato di dispersione prima di applicare il top."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Due strati sottili di colore polimerizzano meglio di uno spesso."
+    },
+    {
+      "cat": "lavoro",
+      "testo": "Per le foto, fai piegare leggermente le dita alla cliente, come se tenesse una tazzina: la mano sembra più elegante."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Il pollice va in lampada da solo: messo insieme alle altre dita prende meno luce."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Passa il nail prep anche sotto il bordo libero, per evitare sollevamenti."
+    },
+    {
+      "cat": "curiosita",
+      "testo": "Il cat eye funziona grazie a minuscole particelle di ferro: la calamita le sposta e crea la riga di luce."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Per un french pulito tieni ferma la tua mano e fai ruotare il dito della cliente."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Per una baby boomer perfetta, applica il top matt con la spugnetta."
+    },
+    {
+      "cat": "lavoro",
+      "testo": "D’inverno consiglia alle clienti una crema mani da usare tra un appuntamento e l’altro."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Prendi il glitter con un pennellino appena bagnato con la base: ne raccogli di più e lo posi dove vuoi tu."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Le allergie all’HEMA vengono quasi sempre dal gel non indurito che tocca la pelle: tieniti a un capello dalla cuticola."
+    },
+    {
+      "cat": "curiosita",
+      "testo": "Le unghie delle mani crescono circa 3 mm al mese, quelle dei piedi meno della metà. Un’unghia della mano si rinnova in circa 6 mesi."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Un bastoncino d’arancio bagnato nel cleaner corregge le sbavature prima della lampada."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Prima di mettere glitter e polveri, metti un velo di protezione peel-off sulla pelle intorno: a fine lavoro lo togli e la pelle resta pulita."
+    },
+    {
+      "cat": "lavoro",
+      "testo": "Una foto dello stesso lavoro dopo 3 settimane, quando regge ancora benissimo, è la pubblicità migliore."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Se la cliente ha le mani che sudano, deidrata l’unghia due volte e lavora un dito alla volta."
+    },
+    {
+      "cat": "curiosita",
+      "testo": "La “lunula”, la mezzaluna bianca alla base dell’unghia, prende il nome dal latino “piccola luna”. Di solito si vede meglio sul pollice."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Per la rimozione del semipermanente, lima bene il top prima di avvolgere nel remover: l’acetone entra prima e fai meno fatica."
+    },
+    {
+      "cat": "lavoro",
+      "testo": "Fai una pausa pranzo vera, almeno 20 minuti senza telefono: il pomeriggio lavori meglio."
+    },
+    {
+      "cat": "trucco",
+      "testo": "Tieni le boccette in piedi e lontane dalla finestra: il sole può far indurire il semipermanente anche dentro."
+    },
+    {
+      "cat": "lavoro",
+      "testo": "Le clienti di dicembre sono spesso nuove: un biglietto con il tuo listino nel sacchetto le fa tornare a gennaio."
+    },
+    {
+      "cat": "auguri",
+      "testo": "Buon Natale! 🎄 Grazie per questo dicembre insieme."
+    }
+  ],
+  "addobbi": {
+    "2026-12-01": "ghirlanda",
+    "2026-12-02": "lucine",
+    "2026-12-03": "ghirlanda",
+    "2026-12-04": "palline",
+    "2026-12-05": "lucine",
+    "2026-12-06": "palline",
+    "2026-12-07": "ghirlanda",
+    "2026-12-08": "lucine",
+    "2026-12-09": "ghirlanda",
+    "2026-12-10": "palline",
+    "2026-12-11": "ghirlanda",
+    "2026-12-12": "palline",
+    "2026-12-13": "lucine",
+    "2026-12-14": "ghirlanda",
+    "2026-12-15": "lucine",
+    "2026-12-16": "palline",
+    "2026-12-17": "lucine",
+    "2026-12-18": "palline",
+    "2026-12-19": "ghirlanda",
+    "2026-12-20": "lucine",
+    "2026-12-21": "palline",
+    "2026-12-22": "lucine",
+    "2026-12-23": "palline",
+    "2026-12-24": "lucine",
+    "2026-12-25": "lucine",
+    "2026-12-26": "palline",
+    "2026-12-27": "ghirlanda",
+    "2026-12-28": "lucine",
+    "2026-12-29": "ghirlanda",
+    "2026-12-30": "lucine",
+    "2026-12-31": "palline",
+    "2027-01-01": "palline",
+    "2027-01-02": "ghirlanda",
+    "2027-01-03": "lucine",
+    "2027-01-04": "ghirlanda",
+    "2027-01-05": "palline",
+    "2027-01-06": "ghirlanda"
+  }
 }
