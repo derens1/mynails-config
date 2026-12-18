@@ -13,6 +13,21 @@
   "biglietto": {
     "dal": "2026-12-12"
   },
+  "storia": {
+    "id": "avviso-novita-dic-2026",
+    "per": "tecnica",
+    "rimanda": "novita",
+    "dal": "2026-12-18",
+    "al": "2027-01-06",
+    "notifica": "2026-12-19T10:00",
+    "schermate": [
+      {
+        "titolo": "Ehy! My Nails ha delle novità da mostrarti",
+        "testo": "Incassi come vuoi tu, tempi e prezzi dei trattamenti e un’agenda che blocca lo spazio. Tocca e guarda.",
+        "icona": "sparkle"
+      }
+    ]
+  },
   "offerte": [
     {
       "id": "michellenails-deborah",
